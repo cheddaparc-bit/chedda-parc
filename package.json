@@ -1,0 +1,12 @@
+{
+  "name": "chedda-phone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chedda Phone - متجر الهواتف واللواحق وشحن الرصيد وشرائح SIM",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.3"
+  }
+}
